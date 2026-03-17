@@ -1,0 +1,114 @@
+{
+  "scenario": "A",
+  "scenario_name": "Safety / Tolerability Stress",
+  "source_file": "data/co45042_uk_scenario_A1_safety.xlsx",
+  "generated_at": "2026-03-17",
+  "summary": {
+    "critical": 0,
+    "high": 1,
+    "medium": 3,
+    "total": 4
+  },
+  "findings": [
+    {
+      "id": "safety_001",
+      "domain": "safety",
+      "signal": "ALT Elevation \u2014 Experimental Arm, Cycles 1-4",
+      "severity": "Medium",
+      "affected_subjects": [
+        "UK007-021",
+        "UK011-042",
+        "UK003-048",
+        "UK003-067",
+        "UK001-070"
+      ],
+      "affected_sites": [
+        "UK007",
+        "UK011",
+        "UK003",
+        "UK001"
+      ],
+      "metric_label": "Mean ALT (U/L) \u2014 Experimental Arm, Cycles 1-4",
+      "metric_baseline": 30.23,
+      "metric_scenario": 33.98,
+      "pct_change": 12.4,
+      "explanation": "Mean ALT in the experimental arm during cycles 1-4 is 34.0 U/L, representing a 12.4% increase from baseline (30.23 U/L). Five subjects crossed the protocol-defined dose reduction threshold (ALT >80 U/L), consistent with early hepatic stress from Divarasib. No subject reached the 3\u00d7ULN Critical threshold (>120 U/L)."
+    },
+    {
+      "id": "safety_002",
+      "domain": "safety",
+      "signal": "AE Severity Distribution Shift \u2014 Increased Severe Events",
+      "severity": "High",
+      "affected_subjects": [
+        "UK004-031",
+        "UK002-043",
+        "UK003-048",
+        "UK002-050",
+        "UK002-055",
+        "UK010-064",
+        "UK010-073"
+      ],
+      "affected_sites": [
+        "UK004",
+        "UK002",
+        "UK003",
+        "UK010"
+      ],
+      "metric_label": "Severe AE percentage of all AEs",
+      "metric_baseline": 5.0,
+      "metric_scenario": 7.0,
+      "pct_change": 41.4,
+      "explanation": "Severe AEs account for 7.0% of all AEs in Scenario A vs 5.0% at baseline \u2014 a 41.4% relative increase. Absolute Severe count increased from 5 to 7. This shift exceeds the 40% relative threshold and warrants medical monitor review."
+    },
+    {
+      "id": "safety_003",
+      "domain": "safety",
+      "signal": "Immune-Related Adverse Events (irAE) \u2014 Hypothyroidism and Pneumonitis",
+      "severity": "Medium",
+      "affected_subjects": [
+        "UK004-024",
+        "UK009-025",
+        "UK002-030",
+        "UK002-043",
+        "UK003-048",
+        "UK006-056",
+        "UK010-064",
+        "UK009-066",
+        "UK010-068",
+        "UK003-069",
+        "UK001-070",
+        "UK011-071",
+        "UK010-073",
+        "UK004-079"
+      ],
+      "affected_sites": [
+        "UK004",
+        "UK009",
+        "UK002",
+        "UK003",
+        "UK006",
+        "UK010",
+        "UK001",
+        "UK011"
+      ],
+      "metric_label": "Count of immune-related AEs (Hypothyroidism, Pneumonitis)",
+      "metric_baseline": null,
+      "metric_scenario": 15.0,
+      "pct_change": null,
+      "explanation": "15 immune-related AEs detected across 14 subjects at 8 sites, including 3 Pneumonitis events. No Myocarditis identified. Hypothyroidism is expected with Pembrolizumab; however, Pneumonitis requires close monitoring as it can escalate to Grade 3-4 requiring steroid intervention."
+    },
+    {
+      "id": "safety_004",
+      "domain": "safety",
+      "signal": "Abnormal ECG Count Increase",
+      "severity": "Medium",
+      "affected_subjects": [],
+      "affected_sites": [],
+      "metric_label": "Abnormal ECG count",
+      "metric_baseline": 13.0,
+      "metric_scenario": 15.0,
+      "pct_change": 15.4,
+      "explanation": "Abnormal ECG count increased from 13 to 15 (15.4% increase). Mean QTcF is stable at 432.0 ms. No subjects exceeded the 500 ms critical QTcF threshold. Trend warrants continued monitoring."
+    }
+  ]
+}

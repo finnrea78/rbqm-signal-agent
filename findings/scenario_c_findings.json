@@ -1,0 +1,89 @@
+{
+  "scenario": "C",
+  "scenario_name": "Efficacy Signal",
+  "source_file": "data/co45042_uk_scenario_C1_efficacy.xlsx",
+  "generated_at": "2026-03-17",
+  "summary": {
+    "critical": 1,
+    "high": 3,
+    "medium": 1,
+    "total": 5
+  },
+  "findings": [
+    {
+      "id": "efficacy_001",
+      "domain": "efficacy",
+      "signal": "ORR Decrease \u2014 Control Arm (Pembrolizumab+Chemo)",
+      "severity": "High",
+      "affected_subjects": [],
+      "affected_sites": [
+        "all"
+      ],
+      "metric_label": "ORR% \u2014 Control Arm (Best Overall Response)",
+      "metric_baseline": 55.6,
+      "metric_scenario": 38.9,
+      "pct_change": -30.0,
+      "explanation": "Control arm ORR decreased from 55.6% at baseline to 38.9% in Scenario C (a 30.0% relative reduction). CR+PR count fell from 20 to 14 subjects. This widening of the response gap between arms strengthens the experimental arm's superiority signal and may trigger early superiority stopping rules at interim analysis."
+    },
+    {
+      "id": "efficacy_002",
+      "domain": "efficacy",
+      "signal": "Progressive Disease Rate Increase \u2014 Control Arm",
+      "severity": "Critical",
+      "affected_subjects": [],
+      "affected_sites": [
+        "all"
+      ],
+      "metric_label": "PD as Best Overall Response% \u2014 Control Arm",
+      "metric_baseline": 22.2,
+      "metric_scenario": 36.1,
+      "pct_change": 62.5,
+      "explanation": "Control arm PD rate (as best overall response) increased from 22.2% to 36.1% (+62.5% relative change). 13 of 36 control subjects have PD as their best response. A rising PD rate on the control arm, combined with a falling PD rate on the experimental arm, constitutes a strong composite efficacy signal that regulators and the DSMB will scrutinize at interim analysis."
+    },
+    {
+      "id": "efficacy_003",
+      "domain": "efficacy",
+      "signal": "Progressive Disease Rate Reduction \u2014 Experimental Arm",
+      "severity": "High",
+      "affected_subjects": [],
+      "affected_sites": [
+        "all"
+      ],
+      "metric_label": "PD as Best Overall Response% \u2014 Experimental Arm",
+      "metric_baseline": 11.9,
+      "metric_scenario": 7.1,
+      "pct_change": -40.0,
+      "explanation": "Experimental arm PD rate (best overall response) fell from 11.9% to 7.1% (-40.0% relative change). Only 3 of 42 experimental subjects had PD as their best response. This reduction in disease progression is consistent with Divarasib's mechanism of action and supports the durable response narrative for the experimental arm."
+    },
+    {
+      "id": "efficacy_004",
+      "domain": "efficacy",
+      "signal": "Complete Response Rate Uplift \u2014 Experimental Arm",
+      "severity": "High",
+      "affected_subjects": [],
+      "affected_sites": [
+        "all"
+      ],
+      "metric_label": "Complete Response (CR) count \u2014 Experimental Arm",
+      "metric_baseline": 10.0,
+      "metric_scenario": 15.0,
+      "pct_change": 50.0,
+      "explanation": "Complete responses (CR) on the experimental arm increased from 10 to 15 subjects (50.0% increase). CR represents the deepest possible response on RECIST and is associated with longest duration of benefit. An increase in CR rate alongside stable ORR indicates a qualitative shift toward deeper responses, consistent with the efficacy signal injected in Scenario C."
+    },
+    {
+      "id": "efficacy_005",
+      "domain": "efficacy",
+      "signal": "Differential Discontinuation \u2014 Fewer Experimental Arm Progressors",
+      "severity": "Medium",
+      "affected_subjects": [],
+      "affected_sites": [
+        "all"
+      ],
+      "metric_label": "Progression-related discontinuations \u2014 by arm",
+      "metric_baseline": null,
+      "metric_scenario": 20.0,
+      "pct_change": null,
+      "explanation": "8 experimental arm subjects vs 12 control arm subjects discontinued due to radiographic progression. Fewer progression-related discontinuations on the experimental arm are consistent with delayed disease progression, supporting the overall survival benefit hypothesis for Divarasib+Pembrolizumab."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-03-17",
+  "source_file": "data/co45042_uk_enhanced_base.xlsx",
+  "subjects": {
+    "total": 80,
+    "exp_arm": 42,
+    "ctl_arm": 38
+  },
+  "safety": {
+    "mean_alt_exp": 30.23,
+    "sd_alt_exp": 14.92,
+    "mean_alt_ctl": 25.78,
+    "mean_ast_exp": 27.11,
+    "ae_severity_dist": {
+      "Mild": 58,
+      "Moderate": 38,
+      "Severe": 5
+    },
+    "sae_count": 0,
+    "dose_interruptions": 0,
+    "mean_qtcf_ms": 431.65,
+    "abnormal_ecg_count": 13
+  },
+  "ops": {
+    "aggregate": {
+      "mean_sdv_pct": 90.85,
+      "mean_entry_days": 7.51,
+      "mean_query_rate": 0.32,
+      "total_open_queries": 45
+    },
+    "per_site": {
+      "UK001": {
+        "sdv_pct": 93.7,
+        "entry_days": 8.2,
+        "query_rate": 0.43,
+        "open_queries": 5,
+        "rbm_risk_score": 55.1
+      },
+      "UK002": {
+        "sdv_pct": 87.8,
+        "entry_days": 7.9,
+        "query_rate": 0.31,
+        "open_queries": 6,
+        "rbm_risk_score": 69.0
+      },
+      "UK003": {
+        "sdv_pct": 93.5,
+        "entry_days": 7.8,
+        "query_rate": 0.19,
+        "open_queries": 1,
+        "rbm_risk_score": 53.8
+      },
+      "UK004": {
+        "sdv_pct": 95.8,
+        "entry_days": 7.8,
+        "query_rate": 0.35,
+        "open_queries": 5,
+        "rbm_risk_score": 58.5
+      },
+      "UK005": {
+        "sdv_pct": 90.9,
+        "entry_days": 7.6,
+        "query_rate": 0.31,
+        "open_queries": 3,
+        "rbm_risk_score": 55.4
+      },
+      "UK006": {
+        "sdv_pct": 89.6,
+        "entry_days": 5.7,
+        "query_rate": 0.28,
+        "open_queries": 4,
+        "rbm_risk_score": 69.3
+      },
+      "UK007": {
+        "sdv_pct": 81.1,
+        "entry_days": 7.9,
+        "query_rate": 0.3,
+        "open_queries": 0,
+        "rbm_risk_score": 63.9
+      },
+      "UK008": {
+        "sdv_pct": 88.4,
+        "entry_days": 7.5,
+        "query_rate": 0.38,
+        "open_queries": 10,
+        "rbm_risk_score": 69.6
+      },
+      "UK009": {
+        "sdv_pct": 86.5,
+        "entry_days": 7.8,
+        "query_rate": 0.3,
+        "open_queries": 1,
+        "rbm_risk_score": 63.8
+      },
+      "UK010": {
+        "sdv_pct": 98.1,
+        "entry_days": 6.0,
+        "query_rate": 0.37,
+        "open_queries": 7,
+        "rbm_risk_score": 58.0
+      },
+      "UK011": {
+        "sdv_pct": 94.0,
+        "entry_days": 8.4,
+        "query_rate": 0.33,
+        "open_queries": 3,
+        "rbm_risk_score": 53.2
+      }
+    }
+  },
+  "efficacy": {
+    "exp_arm": {
+      "CR": 10,
+      "PR": 22,
+      "SD": 5,
+      "PD": 5,
+      "total": 42,
+      "ORR_pct": 76.2
+    },
+    "ctl_arm": {
+      "CR": 1,
+      "PR": 19,
+      "SD": 8,
+      "PD": 8,
+      "total": 36,
+      "ORR_pct": 55.6
+    }
+  }
+}

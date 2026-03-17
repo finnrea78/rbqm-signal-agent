@@ -1,0 +1,124 @@
+{
+  "scenario": "B",
+  "scenario_name": "Operational Pressure",
+  "source_file": "data/co45042_uk_scenario_B1_ops.xlsx",
+  "generated_at": "2026-03-17",
+  "summary": {
+    "critical": 2,
+    "high": 2,
+    "medium": 1,
+    "total": 5
+  },
+  "findings": [
+    {
+      "id": "ops_001",
+      "domain": "ops",
+      "signal": "SDV% Below Target \u2014 Multiple Sites",
+      "severity": "High",
+      "affected_subjects": [],
+      "affected_sites": [
+        "UK001",
+        "UK006",
+        "UK007",
+        "UK010",
+        "UK011"
+      ],
+      "metric_label": "Aggregate mean SDV%",
+      "metric_baseline": 90.85,
+      "metric_scenario": 88.9,
+      "pct_change": -2.1,
+      "explanation": "Five sites (UK001, UK006, UK007, UK010, UK011) are below their SDV% target by >5 percentage points. The most affected site is UK010 with a 13.8pp gap. Low SDV% means data supporting safety and efficacy conclusions may be unverified \u2014 a regulatory audit risk and a trigger for increased monitoring frequency per the Risk-Based Monitoring plan."
+    },
+    {
+      "id": "ops_002",
+      "domain": "ops",
+      "signal": "Data Entry Lag \u2014 Critical Increase at UK001, UK006, UK010",
+      "severity": "Critical",
+      "affected_subjects": [],
+      "affected_sites": [
+        "UK001",
+        "UK006",
+        "UK010"
+      ],
+      "metric_label": "Median data entry days vs baseline per site",
+      "metric_baseline": 7.51,
+      "metric_scenario": 8.93,
+      "pct_change": 18.9,
+      "explanation": "Three sites show data entry lag increases exceeding 60%: UK001: 8.2\u219216.9 days (+106%); UK006: 5.7\u219211.9 days (+109%); UK010: 6.0\u219211.5 days (+92%). Delays of this magnitude mean the safety database is not current, creating a risk of delayed detection of safety signals and non-compliance with regulatory reporting timelines. This is a Critical operational finding requiring immediate site contact."
+    },
+    {
+      "id": "ops_003",
+      "domain": "ops",
+      "signal": "Open Query Backlog \u2014 Critical at UK010, High at UK006 and UK011",
+      "severity": "Critical",
+      "affected_subjects": [],
+      "affected_sites": [
+        "UK006",
+        "UK010",
+        "UK011",
+        "UK002"
+      ],
+      "metric_label": "Total open queries across all sites",
+      "metric_baseline": 45.0,
+      "metric_scenario": 65.0,
+      "pct_change": 44.4,
+      "explanation": "Total open queries increased from 45 to 65 (+44.4%). UK010 has 17 open queries (Critical threshold: >8), UK006 has 13, and UK011 has 10. An unresolved query backlog will delay database lock and data submission to the sponsor."
+    },
+    {
+      "id": "ops_004",
+      "domain": "ops",
+      "signal": "Protocol Deviations \u2014 Visit Window Violations and Missed Assessments",
+      "severity": "Medium",
+      "affected_subjects": [
+        "UK001-010",
+        "UK002-011",
+        "UK009-015",
+        "UK005-022",
+        "UK002-030",
+        "UK011-032",
+        "UK001-038",
+        "UK004-041",
+        "UK002-055",
+        "UK006-061",
+        "UK010-064",
+        "UK003-067",
+        "UK008-078",
+        "UK004-006",
+        "UK010-018",
+        "UK002-050"
+      ],
+      "affected_sites": [
+        "UK005",
+        "UK001",
+        "UK002",
+        "UK003",
+        "UK011",
+        "UK010",
+        "UK009",
+        "UK004",
+        "UK008",
+        "UK006"
+      ],
+      "metric_label": "Count of visit window + missed assessment deviations",
+      "metric_baseline": null,
+      "metric_scenario": 16.0,
+      "pct_change": null,
+      "explanation": "13 visit-out-of-window and 3 missed assessment deviations recorded. Window violations span {len(window_sites)} sites, indicating systemic scheduling pressure. Missed tumor assessments at efficacy timepoints risk introducing bias into ORR calculations."
+    },
+    {
+      "id": "ops_005",
+      "domain": "ops",
+      "signal": "RBM Risk Score Escalation \u2014 UK010",
+      "severity": "High",
+      "affected_subjects": [],
+      "affected_sites": [
+        "UK010"
+      ],
+      "metric_label": "RBM composite risk score (0-100) \u2014 UK010",
+      "metric_baseline": 58.0,
+      "metric_scenario": 82.5,
+      "pct_change": 42.2,
+      "explanation": "UK010's RBM risk score increased from 58.0 to 82.5 (+24.5 points), exceeding the >20-point High threshold. This composite score reflects concurrent deterioration in SDV%, data entry lag, and open query backlog. UK010 should be escalated to the monitoring escalation committee for an unscheduled on-site visit."
+    }
+  ]
+}
